@@ -1,0 +1,322 @@
+[
+  {
+    "name": "grn_1",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "grn_2",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "grn_3",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "grn_4",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "grn_5",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "grn_6",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "grn_7",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "grn_8",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "grn_9",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "grn_10",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "grn_11",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "grn_12",
+    "req": {
+      "city": "BLR",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 95
+    },
+    "expected": "GREEN_WBR"
+  },
+  {
+    "name": "amb_13",
+    "req": {
+      "city": "HYD",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 85
+    },
+    "expected": "AMBER_FILL_DROP"
+  },
+  {
+    "name": "amb_14",
+    "req": {
+      "city": "HYD",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 85
+    },
+    "expected": "AMBER_FILL_DROP"
+  },
+  {
+    "name": "amb_15",
+    "req": {
+      "city": "HYD",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 85
+    },
+    "expected": "AMBER_FILL_DROP"
+  },
+  {
+    "name": "amb_16",
+    "req": {
+      "city": "HYD",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 85
+    },
+    "expected": "AMBER_FILL_DROP"
+  },
+  {
+    "name": "amb_17",
+    "req": {
+      "city": "HYD",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 85
+    },
+    "expected": "AMBER_FILL_DROP"
+  },
+  {
+    "name": "amb_18",
+    "req": {
+      "city": "HYD",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 85
+    },
+    "expected": "AMBER_FILL_DROP"
+  },
+  {
+    "name": "amb_19",
+    "req": {
+      "city": "HYD",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 85
+    },
+    "expected": "AMBER_FILL_DROP"
+  },
+  {
+    "name": "amb_20",
+    "req": {
+      "city": "HYD",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 85
+    },
+    "expected": "AMBER_FILL_DROP"
+  },
+  {
+    "name": "amb_21",
+    "req": {
+      "city": "HYD",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 85
+    },
+    "expected": "AMBER_FILL_DROP"
+  },
+  {
+    "name": "amb_22",
+    "req": {
+      "city": "HYD",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 2,
+      "fill_rate_pct": 85
+    },
+    "expected": "AMBER_FILL_DROP"
+  },
+  {
+    "name": "red_23",
+    "req": {
+      "city": "DEL",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 7.5,
+      "fill_rate_pct": 95
+    },
+    "expected": "RED_CANCEL_SPIKE"
+  },
+  {
+    "name": "red_24",
+    "req": {
+      "city": "DEL",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 7.5,
+      "fill_rate_pct": 95
+    },
+    "expected": "RED_CANCEL_SPIKE"
+  },
+  {
+    "name": "red_25",
+    "req": {
+      "city": "DEL",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 7.5,
+      "fill_rate_pct": 95
+    },
+    "expected": "RED_CANCEL_SPIKE"
+  },
+  {
+    "name": "red_26",
+    "req": {
+      "city": "DEL",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 7.5,
+      "fill_rate_pct": 95
+    },
+    "expected": "RED_CANCEL_SPIKE"
+  },
+  {
+    "name": "red_27",
+    "req": {
+      "city": "DEL",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 7.5,
+      "fill_rate_pct": 95
+    },
+    "expected": "RED_CANCEL_SPIKE"
+  },
+  {
+    "name": "red_28",
+    "req": {
+      "city": "DEL",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 7.5,
+      "fill_rate_pct": 95
+    },
+    "expected": "RED_CANCEL_SPIKE"
+  },
+  {
+    "name": "red_29",
+    "req": {
+      "city": "DEL",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 7.5,
+      "fill_rate_pct": 95
+    },
+    "expected": "RED_CANCEL_SPIKE"
+  },
+  {
+    "name": "red_30",
+    "req": {
+      "city": "DEL",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 7.5,
+      "fill_rate_pct": 95
+    },
+    "expected": "RED_CANCEL_SPIKE"
+  },
+  {
+    "name": "red_31",
+    "req": {
+      "city": "DEL",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 7.5,
+      "fill_rate_pct": 95
+    },
+    "expected": "RED_CANCEL_SPIKE"
+  },
+  {
+    "name": "red_32",
+    "req": {
+      "city": "DEL",
+      "gmv_inr": 100000,
+      "cancel_rate_pct": 7.5,
+      "fill_rate_pct": 95
+    },
+    "expected": "RED_CANCEL_SPIKE"
+  }
+]
